@@ -1,0 +1,6 @@
+{
+  "name": "Netaji: 1945",
+  "description": "Interactive Hindi & English documentary on Netaji Subhas Chandra Bose's 1945 mystery with audio narration, historical dossier archive, and YouTube creator studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

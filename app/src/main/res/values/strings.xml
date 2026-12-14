@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Netaji: 1945</string>
+    <string name="nav_documentary">Documentary</string>
+    <string name="nav_archive">Archive</string>
+    <string name="nav_studio">Creator Studio</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_play_narration">Play narration</string>
+    <string name="action_pause_narration">Pause narration</string>
+    <string name="action_previous_paragraph">Previous paragraph</string>
+    <string name="action_next_paragraph">Next paragraph</string>
+    <string name="action_copy_clipboard">Copy to clipboard</string>
+    <string name="action_share_content">Share content</string>
+    <string name="action_toggle_language">Switch language between Hindi and English</string>
+    <string name="cd_hero_banner">Archival documentary cover illustration for Netaji 1945</string>
+    <string name="cd_chapter_artwork">Historical documentary chapter artwork</string>
+    <string name="cd_thumbnail_preview">YouTube thumbnail concept preview</string>
+</resources>
